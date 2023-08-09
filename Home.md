@@ -24,7 +24,10 @@ Volunteers will be mostly needed where the age distribution of the county popula
 Care centres will be mostly needed where hospital staff and medical facilities per 1000 people in the county is lower, where the positive cases are high, and where the deaths are high.
 
 
+Each county will have 2 metrics contributing to it's need for either a test centre, or volunteers or care centres, or all 3:
+1. The first variable is the "Need" for each of the questions (to establish good or bad in a country setting). For example what is the need in county X for test centres.
+2. Then a risk variable will be used which describes behaviour of people for that county vs other counties. This is composed from the likelihood of wearing a mask or not and the mobility change of people.
 
-
+A county with a high need for a resource and a high risk should very much be considered for any of the 3 questions stated earlier 
 
 </p>
