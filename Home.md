@@ -3,8 +3,8 @@
 
 The solution will focus on the **USA** because the available Covid-19 and geographical datasets are most complete for this country. However, the solution can be scaled to other countries if similar datasets exist.
 
-Analytical Approach:
-* Identify number of cases and deaths per county
-* Identify the areas where people are more or less likely to where a mask
-* Identify county population density
-* Identify the age distribution of each county
+Due to the vast amount of data that is available around Covid-19 and the limited knowledge or resources to interpret all of the available data, the analytical approach will be focussing on:
+* Identifying the number of cases and deaths per county
+* Identifying the areas where people are more or less likely to where a mask
+* Identifying county population density
+* Identifying the age distribution of each county
