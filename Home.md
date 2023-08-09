@@ -18,7 +18,7 @@ Due to the above mentioned limits along with limited knowledge and resources to 
 Test centres are mostly needed where the Covid-19 positive cases are the highest.
 
 2.  Where are volunteers mostly needed for elderly care? </p>
-Volunteers will be mostly needed where the age distribution of the county population is higher.
+Volunteers will be mostly needed where the age distribution of the county population is higher with high elderly positive case numbers. Elderly is determined as 65+.
 
 3.  Where are temporary care centres mostly needed?</p>
 Care centres will be mostly needed where hospital staff and medical facilities per 1000 people in the county is lower, where the positive cases are high, and where the deaths are high.
