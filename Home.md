@@ -8,3 +8,4 @@ Due to the vast amount of data that is available around Covid-19 and the limited
 * Identifying the areas where people are more or less likely to where a mask
 * Identifying county population density
 * Identifying the age distribution of each county
+* Identifying current number of test centres per county
