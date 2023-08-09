@@ -14,13 +14,13 @@ Due to the above mentioned limits along with limited knowledge and resources to 
 * Identifying the hospital resources available per county
 
 ## Three questions should be answered
-1.  Where are temporary test centres mostly needed?
+1.  Where are temporary test centres mostly needed?</p>
 Test centres are mostly needed where the Covid-19 positive cases are increasing, where the deaths are increasing and where the mast usage likelihood is lower
 
-2.  Where are volunteers mostly needed for elderly care? 
+2.  Where are volunteers mostly needed for elderly care? </p>
 Volunteers will be mostly needed where the age distribution of the county population is higher.
 
-3.  Where are temporary care centres mostly needed?
+3.  Where are temporary care centres mostly needed?</p>
 Care centres will be mostly needed where hospital staff and medical facilities per 1000 people in the county is lower, where the positive cases are high, and where the deaths are high.
 
 
