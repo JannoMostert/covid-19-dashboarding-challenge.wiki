@@ -11,5 +11,20 @@ Due to the above mentioned limits along with limited knowledge and resources to 
 * Identifying county population density
 * Identifying the age distribution of each county
 * Identifying the number of vaccination centres that residents can access
+* Identifying the hospital resources available per county
+
+## Three questions should be answered
+1.  Where are temporary test centres mostly needed?
+Test centres are mostly needed where the Covid-19 positive cases are increasing, where the deaths are increasing and where the mast usage likelihood is lower
+
+2.  Where are volunteers mostly needed for elderly care? 
+Volunteers will be mostly needed where the age distribution of the county population is higher.
+
+3.  Where are temporary care centres mostly needed?
+Care centres will be mostly needed where hospital staff and medical facilities per 1000 people in the county is lower, where the positive cases are high, and where the deaths are high.
+
+
+
+
 
 </p>
