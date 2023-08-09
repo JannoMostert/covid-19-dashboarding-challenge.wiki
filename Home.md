@@ -15,7 +15,7 @@ Due to the above mentioned limits along with limited knowledge and resources to 
 
 ## Three questions should be answered
 1.  Where are temporary test centres mostly needed?</p>
-Test centres are mostly needed where the Covid-19 positive cases are increasing, where the deaths are increasing and where the mast usage likelihood is lower
+Test centres are mostly needed where the Covid-19 positive cases are the highest.
 
 2.  Where are volunteers mostly needed for elderly care? </p>
 Volunteers will be mostly needed where the age distribution of the county population is higher.
