@@ -26,7 +26,7 @@ Care centres will be mostly needed where hospital staff and medical facilities p
 
 **Each county will have 2 metrics** contributing to its need for either a test centre, or volunteers or care centres, or all 3:
 1. The first is the **"Need Variable"** for each of the questions (and establish what is "good" or "bad" within the USA setting). For example what is the need in county X for test centres.
-2. Then a **Risk Variable** will be used which describes behaviour of people for that county. This is composed from the likelihood of wearing a mask and the mobility change of people.
+2. Then a **"Risk Variable"** will be used which describes behaviour of people for that county. This is composed from the likelihood of wearing a mask and the mobility change of people.
 
 The need variable identifies the state of the scenario at that moment in time, and the risk variable identifies the potential future change that could occur in the county. A county with a high need for a resource and a high risk should very much be considered for any of the 3 questions stated earlier 
 
