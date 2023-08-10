@@ -18,8 +18,10 @@ Test centres are mostly needed where the Covid-19 positive cases are the highest
 Volunteers will be mostly needed where the age distribution of the county population is higher with high elderly positive case numbers. Elderly is determined as 65+.
 
 3.  **Where are temporary care centres mostly needed?**  
-Care centres will be mostly needed where hospital staff and medical facilities per 1000 people in the county is lower, where the positive cases are high, and where the deaths are high.
+Care centres will be mostly be needed where hospital staff and medical facilities per 1000 people in the county are lower, where the positive cases are higher, and where the deaths are high.
 
 Given the above three questions and the metrics required to aid the decision making for each one, a table can be built containing COVID-19 case info, population info and medical resource info on a county and monthly level. Per month each county can be compared with each other through a heat map. The colours of the heat map can be determined based on the different metrics that help identify whether test centres, volunteers for elderly care and case centres are needed.
+
+All metrics will be converted to a "per 1000 people in the county" metric so that counties can be compared with each other.
 
 </p>
