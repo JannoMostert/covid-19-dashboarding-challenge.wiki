@@ -6,10 +6,8 @@ The solution will focus on the **USA** because the available Covid-19 and geogra
 The analysis should be focussed on being as granular as possible to more accurately determine where test locations are needed. National data isn't helpful, nor will state level data be because it's not specific enough for location analysis. **County level data** will be required which is more actionable for local municipalities. By knowing the granularity of the datasets it focusses the analysis on the most relevant public datasets available.
 
 Due to the above mentioned limits along with limited knowledge and resources to interpret all of the available medical and geographical data, the analytical approach will be focussing on:
-* Identifying population metrics such as population, age, income, age distribution
+* Identifying population metrics such as population, age and income
 * Identifying the number of cases and deaths per county
-* Identifying the areas where people are more or less likely to wear a mask
-* Identifying the number of vaccination centres that residents can access
 * Identifying the hospital resources available per county
 
 ## Three questions should be answered
@@ -22,11 +20,6 @@ Volunteers will be mostly needed where the age distribution of the county popula
 3.  **Where are temporary care centres mostly needed?**  
 Care centres will be mostly needed where hospital staff and medical facilities per 1000 people in the county is lower, where the positive cases are high, and where the deaths are high.
 
-
-**Each county will have 2 metrics** contributing to its need for either a test centre, or volunteers or care centres, or all 3:
-1. The first is the **"Need Variable"** for each of the questions (and establish what is "good" or "bad" within the USA setting). For example what is the need in county X for test centres.
-2. Then a **"Risk Variable"** will be used which describes behaviour of people for that county. This is composed from the likelihood of wearing a mask and the mobility change of people.
-
-The need variable identifies the state of the scenario at that moment in time, and the risk variable identifies the potential future change that could occur in the county. A county with a high need for a resource and a high risk should very much be considered for any of the 3 questions stated earlier 
+Given the above three questions and the metrics required to aid the decision making for each one, a table can be built containing COVID-19 case info, population info and medical resource info on a county and monthly level. Per month each county can be compared with each other through a heat map. The colours of the heat map can be determined based on the different metrics that help identify whether test centres, volunteers for elderly care and case centres are needed.
 
 </p>
