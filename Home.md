@@ -24,5 +24,8 @@ Given the above three questions and the metrics required to aid the decision mak
 
 All metrics will be converted to a "per 1000 people in the county" metric so that counties can be compared with each other.
 
+## Tableau dashboard
+The Tableau dashboard has been published to Tableau public and can be access [here](https://public.tableau.com/views/Covid19ChallengeDashboard/TestCentreDashboard?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
+
 </p>
 
