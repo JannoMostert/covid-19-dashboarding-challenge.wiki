@@ -34,7 +34,7 @@ List of numbers to rank => [3,4,4,6,7,9,12,13,14,16,17,19,22,23,23,25,28,29,34,3
 In the above example 23.5 is the point where the 75th quantile starts. Any value above and including 23.5 is in the 75th quantile.
 
 ## Tableau dashboard
-The Tableau dashboard has been published to Tableau public and can be access [here].(https://public.tableau.com/views/Covid19ChallengeDashboard/TestCentreDashboard?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link) To find information on how each dashboard works and how to use it, please hover on the lightbulbs:
+The Tableau dashboard has been published to Tableau public and can be access [here](https://public.tableau.com/views/Covid19ChallengeDashboard/TestCentreDashboard?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link). To find information on how each dashboard works and how to use it, please hover on the lightbulbs:
 
 <img width="1397" alt="image" src="https://github.com/JannoMostert/covid-19-dashboarding-challenge/assets/57058488/544d206d-2ba5-4c66-8827-a6bb9a168a61"> 
 
